@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta http-equiv="content-type" content="text/html;charset=utf-8"/>
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com/"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css"/>
+    <title>$BUCK</title>
+    <meta name="description" content="The cutest dog BUCK, is going to a BUCK."/>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+</head>
+<body>
+
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="stars star"></div>
+<div class="navigation-bar">
+    <a class="link" href="">BUY</a>
+ <a class="link" href="">CREATE MEME</a>
+</div>
+<div class="container">
+    <div class="content">
+        <img src="billy.png" class="portrait"/>
+    </div>
+    <div class="content-text">
+        <p>
+            $BUCK is the cutest dog on Solana, on a mission to send $Buck to a Buck
+        </p>
+    </div>
+    <iframe style="border: 5px solid #fff;" width="560" height="315"
+            src="https://www.youtube.com/embed/6QslV86odco?si=v8hmwAKcREFo7AJE"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <a href="">
+        <div class="button"><span>BUY SOME $BUCK!</span></div>
+    </a>
+
+    <div class="ca-text">
+        <p>
+            XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+        </p>
+    </div>
+
+    <div class="container">
+        <div class="externals">
+            <a href="https://Twitter.com/" target="_blank">
+                <div class="square">
+                    <img src="x.svg" alt="logo" class="logo"/></div>
+            </a>
+            <a href=""
+                    target="_blank">
+                <div class="square">
+                    <img src="dexscreener.svg" alt="logo" class="logo"/></div>
+            </a>
+        </div>
+    </div>
+
+    <div class="content-text">
+        <p>
+            Make your own $Buck meme!
+        </p>
+    </div>
+
+    <div class="horizontal-container">
+        <a href=""><img src="meme3.jpg" id="slideshow" class="meme"/></a>
+    </div>
+
+    <script>
+        const images = [
+            "meme3.jpg",
+            "meme2.png",
+            "meme1.png",
+            "meme4.jpg",
+        ];
+
+        let currentImageIndex = 0;
+        const slideshowElement = document.getElementById("slideshow");
+
+        function changeImage() {
+            slideshowElement.classList.add("fade-out");
+
+            setTimeout(() => {
+                currentImageIndex = (currentImageIndex + 1) % images.length;
+                slideshowElement.src = images[currentImageIndex];
+                slideshowElement.classList.remove("fade-out");
+                slideshowElement.classList.add("fade-in");
+            }, 1000);
+        }
+
+        setInterval(changeImage, 3000);
+
+        slideshowElement.classList.add("fade-in");
+    </script>
+    <div style="margin-bottom: 100px;"><a href="#" class="button"><span>CREATE MEME</span></a>
+    </div>
+</div>
+</body>
+
+</html>
